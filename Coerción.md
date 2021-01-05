@@ -16,10 +16,10 @@ var c = "100";
 var d = +c; // Unary operator '+' de forma explícita convierte a número  
 ~~~
 
-Number + Number = Number
-Number + String = String
-String + Number = String
-String + String = String
+Number + Number = Number  
+Number + String = String  
+String + Number = String  
+String + String = String  
 
 ### Ejemplo
 ~~~
