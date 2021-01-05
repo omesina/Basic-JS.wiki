@@ -2,12 +2,12 @@
 La coerción es la conversión automática o implicita de valores de un tipo de dato a otro (Ejemplo: de cadena de texto a número). La conversión es similar a la coerción porque ambas convierten valores de un tipo de dato a otro pero con una diferencia clave - la coerción es implícita mientras que la conversión puede ser implícita o explícita.
 
 ### Ejemplos
-Coerción implicita
+***Coerción implicita***
 ~~~
 var a = 20;
 var b = a + "";
 ~~~
-Coerción explicita
+***Coerción explicita***
 ~~~
 var c = String( a );
 var d = Number( c );
